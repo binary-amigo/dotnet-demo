@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YhYxIMjYgm4=",
+  "success": true,
+  "projectFilePath": "/media/imran/Projects/Internship/POC/dot net demo 4/dot net demo 4.csproj",
+  "expectedPackageFiles": [
+    "/home/imran/.nuget/packages/microsoft.aspnetcore.openapi/8.0.0/microsoft.aspnetcore.openapi.8.0.0.nupkg.sha512",
+    "/home/imran/.nuget/packages/microsoft.openapi/1.4.3/microsoft.openapi.1.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}

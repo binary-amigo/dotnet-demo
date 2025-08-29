@@ -1,0 +1,2299 @@
+Metric Name: process.runtime.dotnet.gc.collections.count, Unit: 
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:14.5045613Z] generation: gen2LongSum
+Value: 1
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:14.5045613Z] generation: gen1LongSum
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:14.5045613Z] generation: gen0LongSum
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.objects.size
+(2025-08-14T07:55:04.5116400Z, 2025-08-14T07:55:14.5046079Z]  LongSumNonMonotonic
+Value: 10882584
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.allocations.size
+(2025-08-14T07:55:04.5116824Z, 2025-08-14T07:55:14.5046085Z]  LongSum
+Value: 12673776
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.committed_memory.size
+(2025-08-14T07:55:04.5116955Z, 2025-08-14T07:55:14.5046088Z]  LongSumNonMonotonic
+Value: 7352320
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.heap.size
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:14.5046093Z] generation: gen0LongSumNonMonotonic
+Value: 584
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:14.5046093Z] generation: gen1LongSumNonMonotonic
+Value: 1089656
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:14.5046093Z] generation: gen2LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:14.5046093Z] generation: lohLongSumNonMonotonic
+Value: 3201456
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:14.5046093Z] generation: pohLongSumNonMonotonic
+Value: 66424
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.heap.fragmentation.size
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:14.5046099Z] generation: gen0LongSumNonMonotonic
+Value: 480
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:14.5046099Z] generation: gen1LongSumNonMonotonic
+Value: 10896
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:14.5046099Z] generation: gen2LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:14.5046099Z] generation: lohLongSumNonMonotonic
+Value: 576
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:14.5046099Z] generation: pohLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.duration
+(2025-08-14T07:55:04.5117369Z, 2025-08-14T07:55:14.5046102Z]  LongSum
+Value: 2904000
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.il_compiled.size
+(2025-08-14T07:55:04.5117480Z, 2025-08-14T07:55:14.5046106Z]  LongSum
+Value: 862833
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.methods_compiled.count, Unit: 
+(2025-08-14T07:55:04.5117635Z, 2025-08-14T07:55:14.5046109Z]  LongSum
+Value: 12393
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.compilation_time
+(2025-08-14T07:55:04.5117743Z, 2025-08-14T07:55:14.5046117Z]  LongSum
+Value: 981791100
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.monitor.lock_contention.count, Unit: 
+(2025-08-14T07:55:04.5117865Z, 2025-08-14T07:55:14.5046122Z]  LongSum
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.threads.count, Unit: 
+(2025-08-14T07:55:04.5117995Z, 2025-08-14T07:55:14.5046126Z]  LongSumNonMonotonic
+Value: 3
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.completed_items.count, Unit: 
+(2025-08-14T07:55:04.5118131Z, 2025-08-14T07:55:14.5046130Z]  LongSum
+Value: 15
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.queue.length, Unit: 
+(2025-08-14T07:55:04.5118236Z, 2025-08-14T07:55:14.5046135Z]  LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.timer.count, Unit: 
+(2025-08-14T07:55:04.5118373Z, 2025-08-14T07:55:14.5046140Z]  LongSumNonMonotonic
+Value: 3
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.assemblies.count, Unit: 
+(2025-08-14T07:55:04.5118487Z, 2025-08-14T07:55:14.5046145Z]  LongSumNonMonotonic
+Value: 126
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.exceptions.count, Unit: 
+(2025-08-14T07:55:04.5118615Z, 2025-08-14T07:55:14.5046148Z]  LongSum
+Value: 1
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.memory.usage
+(2025-08-14T07:55:04.5148206Z, 2025-08-14T07:55:14.5046155Z]  LongSumNonMonotonic
+Value: 107315200
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.memory.virtual
+(2025-08-14T07:55:04.5148577Z, 2025-08-14T07:55:14.5046161Z]  LongSumNonMonotonic
+Value: 281085898752
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.cpu.time
+(2025-08-14T07:55:04.5154156Z, 2025-08-14T07:55:14.5046592Z] process.cpu.state: userDoubleSum
+Value: 1.05
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5154156Z, 2025-08-14T07:55:14.5046592Z] process.cpu.state: systemDoubleSum
+Value: 0.07
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.cpu.count
+(2025-08-14T07:55:04.5154498Z, 2025-08-14T07:55:14.5046598Z]  LongSumNonMonotonic
+Value: 8
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.thread.count
+(2025-08-14T07:55:04.5154602Z, 2025-08-14T07:55:14.5046602Z]  LongSumNonMonotonic
+Value: 25
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.active_requests
+(2025-08-14T07:55:09.6766098Z, 2025-08-14T07:55:14.5046658Z] http.request.method: POST server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.request.duration
+(2025-08-14T07:55:09.6766505Z, 2025-08-14T07:55:14.5047462Z] error.type: 404 http.request.method: POST http.response.status_code: 404 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpHistogram
+Value: Sum: 0.0805751 Count: 1 Min: 0.0805751 Max: 0.0805751 
+(-Infinity,0.005]:0
+(0.005,0.01]:0
+(0.01,0.025]:0
+(0.025,0.05]:0
+(0.05,0.075]:0
+(0.075,0.1]:1
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.open_connections
+(2025-08-14T07:55:09.6767224Z, 2025-08-14T07:55:14.5047470Z] http.connection.state: idle network.peer.address: ::ffff:49.249.95.138 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 1
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:09.6767224Z, 2025-08-14T07:55:14.5047470Z] http.connection.state: active network.peer.address: ::ffff:49.249.95.138 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.request.time_in_queue
+(2025-08-14T07:55:09.6767630Z, 2025-08-14T07:55:14.5047483Z] http.request.method: POST network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpHistogram
+Value: Sum: 0.0370937 Count: 1 Min: 0.0370937 Max: 0.0370937 
+(-Infinity,0.005]:0
+(0.005,0.01]:0
+(0.01,0.025]:0
+(0.025,0.05]:1
+(0.05,0.075]:0
+(0.075,0.1]:0
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: dns.lookup.duration
+(2025-08-14T07:55:09.7024122Z, 2025-08-14T07:55:14.5047490Z] dns.question.name: labs.codexray.ioHistogram
+Value: Sum: 0.0043964 Count: 1 Min: 0.0043964 Max: 0.0043964 
+(-Infinity,0.005]:1
+(0.005,0.01]:0
+(0.01,0.025]:0
+(0.025,0.05]:0
+(0.05,0.075]:0
+(0.075,0.1]:0
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.NameResolution
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+Metric Name: process.runtime.dotnet.gc.collections.count, Unit: 
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:21.8429498Z] generation: gen2LongSum
+Value: 1
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:21.8429498Z] generation: gen1LongSum
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5099663Z, 2025-08-14T07:55:21.8429498Z] generation: gen0LongSum
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.objects.size
+(2025-08-14T07:55:04.5116400Z, 2025-08-14T07:55:21.8429507Z]  LongSumNonMonotonic
+Value: 11677024
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.allocations.size
+(2025-08-14T07:55:04.5116824Z, 2025-08-14T07:55:21.8429509Z]  LongSum
+Value: 13441712
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.committed_memory.size
+(2025-08-14T07:55:04.5116955Z, 2025-08-14T07:55:21.8429512Z]  LongSumNonMonotonic
+Value: 7352320
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.heap.size
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:21.8429517Z] generation: gen0LongSumNonMonotonic
+Value: 584
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:21.8429517Z] generation: gen1LongSumNonMonotonic
+Value: 1089656
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:21.8429517Z] generation: gen2LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:21.8429517Z] generation: lohLongSumNonMonotonic
+Value: 3201456
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117103Z, 2025-08-14T07:55:21.8429517Z] generation: pohLongSumNonMonotonic
+Value: 66424
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.heap.fragmentation.size
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:21.8429522Z] generation: gen0LongSumNonMonotonic
+Value: 480
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:21.8429522Z] generation: gen1LongSumNonMonotonic
+Value: 10896
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:21.8429522Z] generation: gen2LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:21.8429522Z] generation: lohLongSumNonMonotonic
+Value: 576
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5117245Z, 2025-08-14T07:55:21.8429522Z] generation: pohLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.gc.duration
+(2025-08-14T07:55:04.5117369Z, 2025-08-14T07:55:21.8429527Z]  LongSum
+Value: 2904000
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.il_compiled.size
+(2025-08-14T07:55:04.5117480Z, 2025-08-14T07:55:21.8429534Z]  LongSum
+Value: 999473
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.methods_compiled.count, Unit: 
+(2025-08-14T07:55:04.5117635Z, 2025-08-14T07:55:21.8429540Z]  LongSum
+Value: 14214
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.jit.compilation_time
+(2025-08-14T07:55:04.5117743Z, 2025-08-14T07:55:21.8429544Z]  LongSum
+Value: 1187419800
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.monitor.lock_contention.count, Unit: 
+(2025-08-14T07:55:04.5117865Z, 2025-08-14T07:55:21.8429548Z]  LongSum
+Value: 1
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.threads.count, Unit: 
+(2025-08-14T07:55:04.5117995Z, 2025-08-14T07:55:21.8429552Z]  LongSumNonMonotonic
+Value: 6
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.completed_items.count, Unit: 
+(2025-08-14T07:55:04.5118131Z, 2025-08-14T07:55:21.8429554Z]  LongSum
+Value: 24
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.thread_pool.queue.length, Unit: 
+(2025-08-14T07:55:04.5118236Z, 2025-08-14T07:55:21.8429558Z]  LongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.timer.count, Unit: 
+(2025-08-14T07:55:04.5118373Z, 2025-08-14T07:55:21.8429560Z]  LongSumNonMonotonic
+Value: 3
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.assemblies.count, Unit: 
+(2025-08-14T07:55:04.5118487Z, 2025-08-14T07:55:21.8429567Z]  LongSumNonMonotonic
+Value: 127
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.runtime.dotnet.exceptions.count, Unit: 
+(2025-08-14T07:55:04.5118615Z, 2025-08-14T07:55:21.8429570Z]  LongSum
+Value: 4
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Runtime
+	Version: 1.12.0
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.memory.usage
+(2025-08-14T07:55:04.5148206Z, 2025-08-14T07:55:21.8429573Z]  LongSumNonMonotonic
+Value: 111116288
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.memory.virtual
+(2025-08-14T07:55:04.5148577Z, 2025-08-14T07:55:21.8429578Z]  LongSumNonMonotonic
+Value: 281237012480
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.cpu.time
+(2025-08-14T07:55:04.5154156Z, 2025-08-14T07:55:21.8429596Z] process.cpu.state: userDoubleSum
+Value: 1.28
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:04.5154156Z, 2025-08-14T07:55:21.8429596Z] process.cpu.state: systemDoubleSum
+Value: 0.1
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.cpu.count
+(2025-08-14T07:55:04.5154498Z, 2025-08-14T07:55:21.8429599Z]  LongSumNonMonotonic
+Value: 8
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: process.thread.count
+(2025-08-14T07:55:04.5154602Z, 2025-08-14T07:55:21.8429600Z]  LongSumNonMonotonic
+Value: 23
+Instrumentation scope (Meter):
+	Name: OpenTelemetry.Instrumentation.Process
+	Version: 1.12.0-beta.1
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.active_requests
+(2025-08-14T07:55:09.6766098Z, 2025-08-14T07:55:21.8440144Z] http.request.method: POST server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.request.duration
+(2025-08-14T07:55:09.6766505Z, 2025-08-14T07:55:21.8440162Z] error.type: 404 http.request.method: POST http.response.status_code: 404 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpHistogram
+Value: Sum: 0.0859755 Count: 2 Min: 0.0054004 Max: 0.0805751 
+(-Infinity,0.005]:0
+(0.005,0.01]:1
+(0.01,0.025]:0
+(0.025,0.05]:0
+(0.05,0.075]:0
+(0.075,0.1]:1
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.open_connections
+(2025-08-14T07:55:09.6767224Z, 2025-08-14T07:55:21.8440167Z] http.connection.state: idle network.peer.address: ::ffff:49.249.95.138 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 1
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+(2025-08-14T07:55:09.6767224Z, 2025-08-14T07:55:21.8440167Z] http.connection.state: active network.peer.address: ::ffff:49.249.95.138 network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpLongSumNonMonotonic
+Value: 0
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: http.client.request.time_in_queue
+(2025-08-14T07:55:09.6767630Z, 2025-08-14T07:55:21.8440180Z] http.request.method: POST network.protocol.version: 1.1 server.address: labs.codexray.io server.port: 8000 url.scheme: httpHistogram
+Value: Sum: 0.0370937 Count: 1 Min: 0.0370937 Max: 0.0370937 
+(-Infinity,0.005]:0
+(0.005,0.01]:0
+(0.01,0.025]:0
+(0.025,0.05]:1
+(0.05,0.075]:0
+(0.075,0.1]:0
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.Http
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0
+
+Metric Name: dns.lookup.duration
+(2025-08-14T07:55:09.7024122Z, 2025-08-14T07:55:21.8440186Z] dns.question.name: labs.codexray.ioHistogram
+Value: Sum: 0.0043964 Count: 1 Min: 0.0043964 Max: 0.0043964 
+(-Infinity,0.005]:1
+(0.005,0.01]:0
+(0.01,0.025]:0
+(0.025,0.05]:0
+(0.05,0.075]:0
+(0.075,0.1]:0
+(0.1,0.25]:0
+(0.25,0.5]:0
+(0.5,0.75]:0
+(0.75,1]:0
+(1,2.5]:0
+(2.5,5]:0
+(5,7.5]:0
+(7.5,10]:0
+(10,+Infinity]:0
+
+Instrumentation scope (Meter):
+	Name: System.Net.NameResolution
+Resource associated with Metric:
+	os.type: linux
+	os.description: Ubuntu 22.04.5 LTS
+	os.build_id: 6.8.0-65-generic
+	os.name: Ubuntu
+	os.version: 22.04
+	host.name: Grizzly
+	host.id: 4d9d313973394136adef2ac74fe30282
+	process.owner: imran
+	process.pid: 45465
+	process.runtime.description: .NET 8.0.14
+	process.runtime.name: .NET
+	process.runtime.version: 8.0.14
+	container.id: 18065
+	telemetry.distro.name: opentelemetry-dotnet-instrumentation
+	telemetry.distro.version: 1.12.0
+	telemetry.sdk.name: opentelemetry
+	telemetry.sdk.language: dotnet
+	telemetry.sdk.version: 1.12.0
+	service.name: dotnet-local
+	deployment.environment: staging
+	service.version: 1.0.0

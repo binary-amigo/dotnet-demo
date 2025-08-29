@@ -1,0 +1,18 @@
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.csproj.AssemblyReference.cache
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.GeneratedMSBuildEditorConfig.editorconfig
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.AssemblyInfoInputs.cache
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.AssemblyInfo.cs
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.csproj.CoreCompileInputs.cache
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/dot net demo 4
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/dot net demo 4.deps.json
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/dot net demo 4.runtimeconfig.json
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/dot net demo 4.dll
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/dot net demo 4.pdb
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/media/imran/Projects/Internship/POC/dot net demo 4/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net .2D34CA0B.Up2Date
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.dll
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/refint/dot net demo 4.dll
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.pdb
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/dot net demo 4.genruntimeconfig.cache
+/media/imran/Projects/Internship/POC/dot net demo 4/obj/Debug/net8.0/ref/dot net demo 4.dll
